@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:lab/firebase_service.dart';
 import '../services/firebase_service.dart';
 import '../widgets/meal_card.dart';
 
