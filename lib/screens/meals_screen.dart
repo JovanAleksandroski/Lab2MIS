@@ -64,6 +64,14 @@ class _MealsScreenState extends State<MealsScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text('Јадења: ${category ?? ''}'),
+        actions: [
+          IconButton(
+            icon: Icon(Icons.favorite),
+            onPressed: () {
+              Navigator.pushNamed(context, favorites_screen.routeName);
+            },
+          )
+        ],
       ),
       body: _loading
           ? Center(child: CircularProgressIndicator())

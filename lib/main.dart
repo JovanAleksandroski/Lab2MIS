@@ -6,9 +6,19 @@ import 'screens/meals_screen.dart';
 // Student: Jovan Aleksandorski
 // Index: 211248
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp();
   runApp(MealApp());
 }
+
+
+IconButton(
+icon: Icon(Icons.favorite),
+onPressed: () {
+Navigator.pushNamed(context, FavoritesScreen.routeName);
+},
+),
 
 class MealApp extends StatelessWidget {
   @override
